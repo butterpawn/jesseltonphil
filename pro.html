@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jesselton Philharmonic Orchestra</title>
+<meta name="description" content="A community orchestra, wind orchestra and choir in Sabah, Malaysia. Conduct our orchestra online, see upcoming concerts and audition for 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&family=Playfair+Display:wght@500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pro.css">
+</head>
+<body>
+<!-- The professional test version: the same sections, order and words as index.html, styled by pro.css. Both share script.js. -->
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo.svg" width="124" height="68" alt="Jesselton Philharmonic Orchestra, home"></a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#about">About us</a>
+    <a href="#ensembles">Our ensembles</a>
+    <a href="#events">Concerts</a>
+    <a href="#contact">Contact</a>
+    <a class="cta" href="#join">Join us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <h1>Jesselton Philharmonic Orchestra</h1>
+  <div class="lead l">
+    <p>A musical community bringing together musicians through the joy of orchestral music.</p>
+  </div>
+  <div class="lead r">
+    <p><strong>The baton is yours.</strong> Press play, then tap a section to bring it in or send it out. Tap the choir for a song of its own.</p>
+    <button id="play" class="btn yellow big">Start the orchestra</button>
+  </div>
+  <svg id="stage" viewBox="0 0 1200 612" aria-hidden="true"></svg>
+  <div class="desk">
+    <div id="chips" class="chips" role="group" aria-label="Orchestra sections and choir"></div>
+    <div class="dials">
+      <label for="tempo">Tempo <input id="tempo" type="range" min="75" max="130" value="100"></label>
+      <label for="vol">Volume <input id="vol" type="range" min="0" max="100" value="70"></label>
+    </div>
+    <p class="hint">With a mouse, conduct over the stage: wave faster to speed up, slower to slow down. Up is louder, and the section under your baton comes forward.</p>
+    <p class="hint">Orchestra: Tchaikovsky, “Romeo and Juliet”, played by the Colibrì Ensemble. Choir: “Shenandoah”, sung by the Singing Sergeants, US Air Force Band. Sample recordings, credited below.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <figure><img data-photo="group" alt="The orchestra in concert black, gathered on a staircase with their instruments"></figure>
+  <div class="text">
+    <h2>Making music together since 2007</h2>
+    <p class="large">Founded in April 2007, Jesselton Philharmonic Orchestra (JPO) is a community-based musical organisation in Sabah, Malaysia.</p>
+    <p>Established to create opportunities for musicians to learn, grow and perform together, JPO brings together students, working adults and musicians from different backgrounds through the shared language of music.</p>
+    <p>JPO was co-founded by <strong>Yap Ling</strong> and <strong>Chou Yang Ching</strong>, with the aim of creating an environment where musicians, teachers and students could develop their musical abilities through ensemble playing and collaboration.</p>
+  </div>
+</section>
+
+<section class="harp" aria-labelledby="harp-h">
+  <div class="harp-top">
+    <h2 id="harp-h">Go on, touch the strings</h2>
+    <button id="strum" class="btn ink">Strum them all</button>
+  </div>
+  <svg id="strings" aria-hidden="true"></svg>
+</section>
+
+<section class="ens" id="ensembles">
+  <h2>One community, three ensembles</h2>
+  <div class="panels" id="panels">
+    <article class="panel open" data-bg="orchestra">
+      <div class="photo"></div>
+      <h3><button aria-expanded="true">Jesselton Philharmonic Orchestra</button></h3>
+      <div class="more">
+        <p class="large">The full orchestra experience.</p>
+        <p>JPO brings together musicians across the orchestral sections to create the rich, powerful sound of a full symphony orchestra. Through a diverse repertoire spanning classical masterpieces and contemporary works, the orchestra celebrates musical excellence, collaboration and the shared experience of live performance.</p>
+        <button class="btn yellow" data-clip="orchestra">Hear the orchestra</button>
+        <p class="small piece">Dvořák, “New World” Symphony, finale. Sample recording from <a href="https://musopen.org">Musopen</a>, public domain.</p>
+      </div>
+    </article>
+    <article class="panel" data-bg="winds">
+      <div class="photo"></div>
+      <h3><button aria-expanded="false">Jesselton Winds Orchestra</button></h3>
+      <div class="more">
+        <p class="large">The colours of the wind.</p>
+        <p>Featuring woodwind, brass and percussion instruments, JWO explores the distinctive sound and versatility of the wind orchestra through dynamic performances and a diverse musical repertoire.</p>
+        <button class="btn yellow" data-clip="winds">Hear the winds</button>
+        <p class="small piece">Sousa, “Hands Across the Sea”. Sample recording by the US Air Force Concert Band, public domain.</p>
+      </div>
+    </article>
+    <article class="panel" data-bg="choir">
+      <div class="photo"></div>
+      <h3><button aria-expanded="false">Jesselton Philharmonic Choir</button></h3>
+      <div class="more">
+        <p class="large">Many voices, one harmony.</p>
+        <p>JPC brings singers together through the shared joy of choral music. Through vocal expression, musical collaboration and performances, the choir celebrates the beauty of voices united in harmony.</p>
+        <button class="btn yellow" data-clip="choir">Hear the choir</button>
+        <p class="small piece">Handel, “Hallelujah” from Messiah. Sample recording by the <a href="https://commons.wikimedia.org/wiki/File:The_National_Chorus_of_Korea_-_Handel%27s_Messiah,_HWV_56_-_XLIV._Hallelujah.ogg">National Chorus of Korea</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="event" id="events">
+  <div class="twenty" aria-hidden="true">20</div>
+  <div class="text">
+    <h2>JPO 20th Anniversary Concert</h2>
+    <p class="large" id="when">November 2027. Date to be announced.</p>
+    <div class="count" id="count" role="timer" aria-label="Countdown to the concert month"></div>
+    <p>Experience the music. Be part of the moment. Join us and experience the joy of live music.</p>
+    <div class="row">
+      <a class="btn ink" id="news" href="https://www.instagram.com/jpomedia/" target="_blank" rel="noopener">Follow us for the date</a><button class="btn ink" id="ics" hidden>Add to my calendar</button>
+      <button class="btn line" id="clap">Practise your applause</button>
+    </div>
+    <p class="small" id="claps" aria-live="polite">Tap fast. We’re told a standing ovation starts at 20.</p>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="text">
+    <h2>Find your seat in the orchestra</h2>
+    <p class="large">Three questions, one slightly scientific answer.</p>
+    <p>Already know where you belong? Go straight to the form.</p>
+    <a class="btn yellow big" href="https://forms.gle/EoscgWiuP4ih9wCx5" target="_blank" rel="noopener">Audition &amp; recruitment form 2027</a>
+  </div>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <h2>Say hello</h2>
+  <ul>
+    <li><a href="tel:+60168200355">+60 16-820 0355</a><span>Mr Yap Ling</span></li>
+    <li><a href="mailto:jporchestra@gmail.com">jporchestra<wbr>@gmail.com</a><span>Email</span></li>
+    <li><a href="https://www.instagram.com/jpomedia/" target="_blank" rel="noopener">@jpomedia</a><span>Instagram</span></li>
+    <li><a href="https://www.facebook.com/jesseltonphil/" target="_blank" rel="noopener">@jesseltonphil</a><span>Facebook</span></li>
+  </ul>
+  <p class="small">Jesselton Philharmonic Orchestra, Sabah, Malaysia</p>
+  <p class="small credit">Harp notes: <a href="https://github.com/nbrosowsky/tonejs-instruments">tonejs-instruments</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Stage orchestra: excerpt mixed from <a href="https://doi.org/10.5281/zenodo.17347681">The Spheres Dataset</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; our edited section recordings carry the same licence.</p>
+</footer>
+
+<button id="stop" class="btn yellow stop" hidden>Stop the music</button>
+<script>
+/* Seating for this version: violas in front of the conductor, two lines of woodwinds behind them, cellos as deep as the violins */
+window.WAVE_TEMPO = true;
+window.SEATING = [
+  { id: 'choir',   name: 'Choir',         r: [480, 566], a: [1, 179],   rows: [[508, 19]] },
+  { id: 'perc',    name: 'Percussion',    r: [380, 472], a: [1, 57],    rows: [[412, 4]] },
+  { id: 'brass',   name: 'Brass',         r: [380, 472], a: [59, 121],  rows: [[412, 6]] },
+  { id: 'basses',  name: 'Double basses', r: [380, 472], a: [123, 179], rows: [[416, 5]] },
+  { id: 'violins', name: 'Violins',       r: [130, 372], a: [1, 61],    rows: [[298, 4], [196, 3]] },
+  { id: 'woods',   name: 'Woodwinds',     r: [230, 372], a: [63, 117],  rows: [[313, 5], [259, 4]] },
+  { id: 'cellos',  name: 'Cellos',        r: [130, 372], a: [119, 179], rows: [[298, 4], [196, 3]] },
+  { id: 'violas',  name: 'Violas',        r: [130, 222], a: [63, 117],  rows: [[163, 3]] }
+].map(s => ({ ...s, color: '#f2c14e' }));
+</script>
+<script src="script.js"></script>
+<script>
+/* Instrument icons. Class c is the colour of the seat showing through. The bow, drumsticks and singer's mouth come from script.js, which moves them with the music. */
+{
+  const fiddle = `<path d="M0-6C7-6 10-2 9 3 8.500 6 6 7 6 10 6 13 11 14 11 20 11 27 5 29 0 29S-11 27-11 20C-11 14-6 13-6 10-6 7-8.500 6-9 3-10-2-7-6 0-6Z"/><path class="s" d="M0-30V0" stroke-width="3.600"/><path class="s" d="M-5-27H5M-5-22H5" stroke-width="2"/><circle cy="-31" r="3.200"/><path class="s c" d="M-5 9c-2 3 2 6 0 9M5 9c2 3-2 6 0 9M-3 19H3M0 0V8" stroke-width="1.500"/>`;
+  const ICONS = {
+    violin: `<g transform="rotate(28) scale(.960) translate(0 0)">${fiddle}</g>`,
+    viola: `<g transform="rotate(28) scale(.86) translate(0 1)">${fiddle}</g>`,
+    cello: `<g transform="scale(1) translate(0 -4)">${fiddle}<path class="s" d="M0 28V37" stroke-width="2"/></g>`,
+    bass: `<g transform="scale(1.160 1) translate(0 -3)">${fiddle}<path class="s" d="M0 28V35" stroke-width="2"/></g>`,
+    flute: `<g transform="rotate(-38)"><rect x="-29" y="-2.800" width="58" height="5.600" rx="2.800"/><ellipse cx="-18" rx="5" ry="4.200"/><g class="c"><circle cx="-18" r="1.600"/><circle cx="-4" r="1.500"/><circle cx="2" r="1.500"/><circle cx="8" r="1.500"/><circle cx="15" r="1.500"/><circle cx="21" r="1.500"/></g></g>`,
+    oboe: `<g transform="rotate(22)"><path class="s" d="M0-30V-18" stroke-width="1.800"/><path d="M-2-21H2L3.200 18C3.500 22 6 24 6 27H-6C-6 24-3.500 22-3.200 18Z"/><path class="s c" d="M-4-8H4M-4 6H4" stroke-width="1.500"/><path class="s" d="M4-14V0M-4.500 0V12" stroke-width="1.600"/></g>`,
+    clar: `<g transform="rotate(22)"><path d="M-1.500-30H2.500L3.500-21H-3.500ZM-3.500-20H3.500L4 16C4.500 22 9 24 9 28H-9C-9 24-4.500 22-4 16Z"/><path class="s c" d="M-5-10H5M-5 4H5M-5 16H5" stroke-width="1.700"/></g>`,
+    bassoon: `<g transform="rotate(14)"><rect x="-6" y="-31" width="5.500" height="60" rx="2"/><rect x="1" y="-12" width="5.500" height="41" rx="2"/><path class="s" d="M4-12C3-21 13-22 15-14" stroke-width="2"/><path class="s c" d="M-7-18H7M-7 4H7M-7 20H7" stroke-width="1.500"/></g>`,
+    trumpet: `<g transform="rotate(-14)"><path class="s" d="M-28 0H16" stroke-width="3.600"/><path class="s" d="M-29-3.500V3.500" stroke-width="3"/><rect class="s" x="-15" y="0" width="26" height="11" rx="5.500" stroke-width="3"/><path d="M12-2C20-2 25-6 29-12V12C25 6 20 2 12 2Z"/><path class="s" d="M-8-8V14M-2-8V14M4-8V14" stroke-width="4"/></g>`,
+    horn: `<circle class="s" cx="-2" cy="-4" r="14" stroke-width="4"/><circle class="s" cx="-2" cy="-4" r="7" stroke-width="2.600"/><path d="M0 8C8 11 11 17 10 27L29 10C20 11 14 7 12 0Z"/><path class="s" d="M-11-15L-24-22" stroke-width="3"/>`,
+    trombone: `<g transform="rotate(-20)"><path class="s" d="M-6 5H27a3.500 3.500 0 0 1 0 7H-15a9.500 9.500 0 0 1 0-19H3M8 5V12" stroke-width="3"/><path d="M0-9C8-9 13-13 18-19V4C13-2 8-5 0-5Z"/></g>`,
+    tuba: `<path d="M-3-30H25C18-23 16-14 16-2H6C6-14 4-23-3-30Z"/><path class="s" d="M11-4V12a11.500 11.500 0 0 1-23 0V-3a6 6 0 0 1 12 0V12" stroke-width="5.600"/><path class="s" d="M-12-3L-22-9" stroke-width="3"/>`,
+    timpani: `<path class="s" d="M-14 16L-18 28M14 16L18 28M0 20V28" stroke-width="3"/><path d="M-24-2H24C24 14 14 22 0 22S-24 14-24-2Z"/><rect x="-26" y="-9" width="52" height="6" rx="3"/><path class="s c" d="M-16 4C-14 10-9 14-4 15" stroke-width="2"/>`,
+    snare: `<path class="s" d="M-12 14L-18 28M12 14L18 28" stroke-width="3"/><rect x="-23" y="-7" width="46" height="23" rx="3"/><path class="s c" d="M-23-1H23M-23 10H23M-12-1V10M0-1V10M12-1V10" stroke-width="1.600"/>`,
+    cymbal: `<path class="s" d="M0-12V28M0 12L-13 28M0 12L13 28" stroke-width="3"/><ellipse cy="-11" rx="27" ry="4.600" transform="rotate(-9 0 -11)"/><circle cy="-16" r="3.600"/>`,
+    singer: `<g transform="scale(.9)"><circle cy="-13" r="11"/><path d="M-21 27C-21 9-11 3 0 3S21 9 21 27Z"/><path class="c" d="M-13 11L-1 14V25L-13 22ZM13 11L1 14V25L13 22Z"/></g>`
+  };
+  const PLAYERS = {
+    violins: ['violin'], violas: ['viola'], cellos: ['cello'], basses: ['bass'], choir: ['singer'],
+    woods: ['clar', 'clar', 'clar', 'bassoon', 'bassoon', 'flute', 'flute', 'oboe', 'oboe'],
+    brass: ['horn', 'horn', 'trumpet', 'trumpet', 'trombone', 'tuba'],
+    perc: ['timpani', 'timpani', 'snare', 'cymbal']
+  };
+  const MOVING = { violin: 'M-28-5L19 20', viola: 'M-26-3L18 20', cello: 'M-26 12L26 6', bass: 'M-26 13L26 7', timpani: 'M-18-27L-7-13M18-27L7-13', snare: 'M-16-24L5-10M16-24L-5-10', cymbal: 'M9-29L20-17' };
+  for (const [id, who] of Object.entries(PLAYERS)) document.querySelectorAll(`#stage .sec[data-id=${id}] .fig`).forEach((f, i) => {
+    const name = who[i % who.length], bow = f.querySelector('.bow'), mouth = f.querySelector('.mouth');
+    f.innerHTML = `<g class="ic">${ICONS[name]}</g>`;
+    if (bow && MOVING[name]) { bow.setAttribute('d', MOVING[name]); f.firstChild.append(bow); }
+    if (mouth) { mouth.setAttribute('cy', -9); f.firstChild.append(mouth); }
+  });
+  /* The visitor is the conductor, so only a baton is drawn. script.js turns it towards the mouse and beats time with it. */
+  const me = document.querySelector('#stage>g:not(.sec)');
+  me.setAttribute('transform', 'translate(574 652)');
+  me.querySelector('#armR').innerHTML = '<path d="M-28 0C-28-12-12-13 0-5.500L110-2V2L0 5.500C-12 13-28 12-28 0Z"/>';
+
+  /* Each section's name follows its curve */
+  for (const [id, r, a, b] of [['choir', 543, 1, 179], ['perc', 448, 1, 57], ['brass', 448, 59, 121], ['basses', 450, 123, 179], ['violins', 349, 1, 61], ['woods', 349, 63, 117], ['cellos', 349, 119, 179], ['violas', 199, 63, 117]]) {
+    const at = d => { const t = Math.PI - d * Math.PI / 180; return (600 + r * Math.cos(t)).toFixed(1) + ' ' + (604 - r * Math.sin(t)).toFixed(1); };
+    document.querySelector(`#stage .sec[data-id=${id}]`).insertAdjacentHTML('beforeend', `<path id="arc-${id}" d="M${at(a)}A${r} ${r} 0 0 1 ${at(b)}" fill="none"/><text class="name"><textPath href="#arc-${id}" startOffset="50%">${document.querySelector(`#chips [data-id=${id}]`).textContent}</textPath></text>`);
+  }
+}
+
+/* Tempo follows how fast the mouse is waved over the stage: slow is calm, fast is lively. A resting mouse lets the music settle back to its normal speed. */
+{
+  const stage = document.querySelector('#stage'), tempo = document.querySelector('#tempo'), play = document.querySelector('#play');
+  let last = null, pace = 0, goal = null, moved = 0;
+  stage.addEventListener('pointermove', e => {
+    if (e.pointerType != 'mouse') return;
+    const now = performance.now();
+    if (last && now > last.t) {
+      const gap = Math.min(now - last.t, 200), v = Math.hypot(e.clientX - last.x, e.clientY - last.y) / stage.clientWidth / (now - last.t) * 1000;   // stage widths per second
+      pace += (v - pace) * (1 - Math.exp(-gap / 350));
+      goal = pace < .6 ? 75 + pace / .6 * 25 : Math.min(130, 100 + (pace - .6) / 1.2 * 30); moved = now;
+    }
+    last = { x: e.clientX, y: e.clientY, t: now };
+  });
+  stage.addEventListener('pointerleave', () => last = null);
+  tempo.addEventListener('input', () => goal = null);   // moving the slider by hand takes over
+  setInterval(() => {
+    if (goal === null || play.textContent != 'Stop the orchestra') return;
+    if (performance.now() - moved > 1200) { goal = 100; pace = .6; }
+    const next = +tempo.value + (goal - tempo.value) * .22;
+    tempo.value = Math.abs(goal - next) < 1.5 ? goal : goal > tempo.value ? Math.ceil(next) : Math.floor(next);
+    if (goal == 100 && tempo.value == 100) goal = null;
+  }, 80);
+}
+</script>
+</body>
+</html>

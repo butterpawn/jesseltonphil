@@ -88,7 +88,7 @@ links.onclick = e => e.target.closest('a') && setMenu(false);
 
 /* ===== Sections of the orchestra: rings (inner, outer radius), angles from stage left ===== */
 const PINK = '#ff2f8e', YEL = '#ffd600', SKY = '#8fd3ff', WHITE = '#ffffff', CORAL = '#ff8a5c';
-const SECTIONS = [
+const SECTIONS = window.SEATING || [
   { id: 'choir',   name: 'Choir',            color: WHITE, r: [464, 566], a: [1, 179],   rows: [[508, 21]] },
   { id: 'perc',    name: 'Percussion',       color: CORAL, r: [360, 456], a: [1, 57],    rows: [[400, 4]] },
   { id: 'brass',   name: 'Brass',            color: YEL,   r: [360, 456], a: [59, 121],  rows: [[400, 6]] },
@@ -364,7 +364,7 @@ stage.addEventListener('pointermove', e => {
   const r = stage.getBoundingClientRect(), x = clamp((e.clientX - r.left) / r.width, 0, 1), y = clamp((e.clientY - r.top) / r.height, 0, 1);
   aim = Math.atan2(y * 612 - (CY - 60), x * 1200 - (CX + 26)) * 180 / Math.PI;
   if (playing && !singing && e.pointerType == 'mouse') {
-    tempoEl.value = 75 + x * 55; volEl.value = 45 + (1 - y) * 50; volEl.oninput();
+    if (!window.WAVE_TEMPO) tempoEl.value = 75 + x * 55; volEl.value = 45 + (1 - y) * 50; volEl.oninput();
     const id = e.target.closest('.sec')?.dataset.id, next = active[id] ? id : null;
     if (next != lead) { lead = next; mix(); }
   }
