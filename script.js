@@ -4,16 +4,16 @@
    The date and calendar button then appear by themselves, and the countdown runs to that moment. */
 const CONCERT = null;
 const CONCERT_MONTH = new Date('2027-11-01T00:00:00+08:00');   // until then, the countdown runs to the start of this month
-const PHOTO_BASE = 'photos/';
+const PHOTO_BASE = '';   // the photos sit next to index.html
 const PHOTOS = {
   group: 'image02.jpg',
   orchestra: 'container01.jpg',
   winds: 'container05.jpg',
   choir: 'container06.jpg'
 };
-/* The stage plays one real performance, with a separate recording for each section (audio/violins.mp3 and so on).
+/* The stage plays one real performance, with a separate recording for each section (violins.mp3 and so on).
    All of them start together; loop is where they jump back to the start, in seconds. The choir sings its own piece, from CLIPS.q_choir. */
-const STAGE = { dir: 'audio/', bpm: 150, loop: 37.7, gain: 1 };
+const STAGE = { dir: '', bpm: 150, loop: 37.7, gain: 1 };
 const FORM = 'https://forms.gle/EoscgWiuP4ih9wCx5';
 
 /* Social media links shown under each ensemble. Paste a full address between the quotes and its button appears; empty ones stay hidden. */
@@ -42,7 +42,7 @@ const SOCIALS = {
 };
 
 /* The "Hear" buttons play real performances. To use JPO's own recordings, swap these links
-   for your files (for example 'audio/jpo.mp3') and update the credit under each button in index.html. */
+   for your files (for example 'jpo.mp3') and update the credit under each button in index.html. */
 const COMMONS = 'https://upload.wikimedia.org/wikipedia/commons/';
 const twice = (dir, f) => `${COMMONS}transcoded/${dir}/${f}/${f}.mp3`;
 const CLIPS = {
