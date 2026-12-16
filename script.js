@@ -23,7 +23,7 @@ const SOCIALS = {
     Facebook: 'https://www.facebook.com/jesseltonphil/',
     YouTube: 'https://www.youtube.com/@JesseltonPhilharmonicOrchestra',
     Threads: 'https://www.threads.com/@jpomedia',
-    TikTok: ''
+    TikTok: 'https://www.tiktok.com/@.jpomedia'
   },
   winds: {
     Instagram: 'https://www.instagram.com/jesseltonwindsorchestra/',
