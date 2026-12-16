@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jesselton Philharmonic Orchestra</title>
+<meta name="description" content="A community orchestra, wind orchestra and choir in Sabah, Malaysia. Conduct our orchestra online, see upcoming concerts and audition for 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&family=Grenze+Gotisch:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#about">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top"><img src="logo.svg" width="124" height="68" alt="Jesselton Philharmonic Orchestra, home"></a>
+  <button id="menu" class="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#about">About us</a>
+    <a href="#ensembles">Our ensembles</a>
+    <a href="#events">Concerts</a>
+    <a href="#contact">Contact</a>
+    <a class="cta" href="#join">Join us</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="top">
+  <h1>Jesselton Philharmonic Orchestra</h1>
+  <div class="lead l">
+    <p>A musical community bringing together musicians through the joy of orchestral music.</p>
+  </div>
+  <div class="lead r">
+    <p><strong>The baton is yours.</strong> Press play, then tap a section to bring it in or send it out. Tap the choir for a song of its own.</p>
+    <button id="play" class="btn yellow big">Start the orchestra</button>
+  </div>
+  <svg id="stage" viewBox="0 0 1200 612" aria-hidden="true"></svg>
+  <div class="desk">
+    <div id="chips" class="chips" role="group" aria-label="Orchestra sections and choir"></div>
+    <div class="dials">
+      <label for="tempo">Tempo <input id="tempo" type="range" min="75" max="130" value="100"></label>
+      <label for="vol">Volume <input id="vol" type="range" min="0" max="100" value="70"></label>
+    </div>
+    <p class="hint">With a mouse, conduct over the stage: right is faster, up is louder, and the section under your baton comes forward.</p>
+    <p class="hint">Orchestra: Tchaikovsky, “Romeo and Juliet”, played by the Colibrì Ensemble. Choir: “Shenandoah”, sung by the Singing Sergeants, US Air Force Band. Sample recordings, credited below.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <figure><img data-photo="group" alt="The orchestra in concert black, gathered on a staircase with their instruments"></figure>
+  <div class="text">
+    <h2>Making music together since 2007</h2>
+    <p class="large">Founded in April 2007, Jesselton Philharmonic Orchestra (JPO) is a community-based musical organisation in Sabah, Malaysia.</p>
+    <p>Established to create opportunities for musicians to learn, grow and perform together, JPO brings together students, working adults and musicians from different backgrounds through the shared language of music.</p>
+    <p>JPO was co-founded by <strong>Yap Ling</strong> and <strong>Chou Yang Ching</strong>, with the aim of creating an environment where musicians, teachers and students could develop their musical abilities through ensemble playing and collaboration.</p>
+  </div>
+</section>
+
+<section class="harp" aria-labelledby="harp-h">
+  <div class="harp-top">
+    <h2 id="harp-h">Go on, touch the strings</h2>
+    <button id="strum" class="btn ink">Strum them all</button>
+  </div>
+  <svg id="strings" aria-hidden="true"></svg>
+</section>
+
+<section class="ens" id="ensembles">
+  <h2>One community, three ensembles</h2>
+  <div class="panels" id="panels">
+    <article class="panel open" data-bg="orchestra">
+      <div class="photo"></div>
+      <h3><button aria-expanded="true">Jesselton Philharmonic Orchestra</button></h3>
+      <div class="more">
+        <p class="large">The full orchestra experience.</p>
+        <p>JPO brings together musicians across the orchestral sections to create the rich, powerful sound of a full symphony orchestra. Through a diverse repertoire spanning classical masterpieces and contemporary works, the orchestra celebrates musical excellence, collaboration and the shared experience of live performance.</p>
+        <button class="btn yellow" data-clip="orchestra">Hear the orchestra</button>
+        <p class="small piece">Dvořák, “New World” Symphony, finale. Sample recording from <a href="https://musopen.org">Musopen</a>, public domain.</p>
+      </div>
+    </article>
+    <article class="panel" data-bg="winds">
+      <div class="photo"></div>
+      <h3><button aria-expanded="false">Jesselton Winds Orchestra</button></h3>
+      <div class="more">
+        <p class="large">The colours of the wind.</p>
+        <p>Featuring woodwind, brass and percussion instruments, JWO explores the distinctive sound and versatility of the wind orchestra through dynamic performances and a diverse musical repertoire.</p>
+        <button class="btn yellow" data-clip="winds">Hear the winds</button>
+        <p class="small piece">Sousa, “Hands Across the Sea”. Sample recording by the US Air Force Concert Band, public domain.</p>
+      </div>
+    </article>
+    <article class="panel" data-bg="choir">
+      <div class="photo"></div>
+      <h3><button aria-expanded="false">Jesselton Philharmonic Choir</button></h3>
+      <div class="more">
+        <p class="large">Many voices, one harmony.</p>
+        <p>JPC brings singers together through the shared joy of choral music. Through vocal expression, musical collaboration and performances, the choir celebrates the beauty of voices united in harmony.</p>
+        <button class="btn yellow" data-clip="choir">Hear the choir</button>
+        <p class="small piece">Handel, “Hallelujah” from Messiah. Sample recording by the <a href="https://commons.wikimedia.org/wiki/File:The_National_Chorus_of_Korea_-_Handel%27s_Messiah,_HWV_56_-_XLIV._Hallelujah.ogg">National Chorus of Korea</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="event" id="events">
+  <div class="twenty" aria-hidden="true">20</div>
+  <div class="text">
+    <h2>JPO 20th Anniversary Concert</h2>
+    <p class="large" id="when">November 2027. Date to be announced.</p>
+    <div class="count" id="count" role="timer" aria-label="Countdown to the concert month"></div>
+    <p>Experience the music. Be part of the moment. Join us and experience the joy of live music.</p>
+    <div class="row">
+      <a class="btn ink" id="news" href="https://www.instagram.com/jpomedia/" target="_blank" rel="noopener">Follow us for the date</a><button class="btn ink" id="ics" hidden>Add to my calendar</button>
+      <button class="btn line" id="clap">Practise your applause</button>
+    </div>
+    <p class="small" id="claps" aria-live="polite">Tap fast. We’re told a standing ovation starts at 20.</p>
+  </div>
+</section>
+
+<section class="join" id="join">
+  <div class="text">
+    <h2>Find your seat in the orchestra</h2>
+    <p class="large">Three questions, one slightly scientific answer.</p>
+    <p>Already know where you belong? Go straight to the form.</p>
+    <a class="btn yellow big" href="https://forms.gle/EoscgWiuP4ih9wCx5" target="_blank" rel="noopener">Audition &amp; recruitment form 2027</a>
+  </div>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</section>
+</main>
+
+<footer class="contact" id="contact">
+  <h2>Say hello</h2>
+  <ul>
+    <li><a href="tel:+60168200355">+60 16-820 0355</a><span>Mr Yap Ling</span></li>
+    <li><a href="mailto:jporchestra@gmail.com">jporchestra<wbr>@gmail.com</a><span>Email</span></li>
+    <li><a href="https://www.instagram.com/jpomedia/" target="_blank" rel="noopener">@jpomedia</a><span>Instagram</span></li>
+    <li><a href="https://www.facebook.com/jesseltonphil/" target="_blank" rel="noopener">@jesseltonphil</a><span>Facebook</span></li>
+  </ul>
+  <p class="small">Jesselton Philharmonic Orchestra, Sabah, Malaysia</p>
+  <p class="small credit">Harp notes: <a href="https://github.com/nbrosowsky/tonejs-instruments">tonejs-instruments</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Stage orchestra: excerpt mixed from <a href="https://doi.org/10.5281/zenodo.17347681">The Spheres Dataset</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; our edited section recordings carry the same licence.</p>
+</footer>
+
+<button id="stop" class="btn yellow stop" hidden>Stop the music</button>
+<script src="script.js"></script>
+</body>
+</html>
